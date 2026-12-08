@@ -1,0 +1,20 @@
+{
+  "name": "@jhoonyeel/frontend-baseline",
+  "version": "1.0.0",
+  "description": "프론트엔드 프로젝트에서 공통으로 사용하는 최소 개발 환경 기준을 관리합니다.",
+  "type": "module",
+  "bin": {
+    "frontend-baseline": "bin/apply.mjs"
+  },
+  "files": [
+    "bin",
+    "files",
+    "docs"
+  ],
+  "author": "jhoonyeel",
+  "license": "MIT",
+  "keywords": [
+    "frontend",
+    "baseline"
+  ]
+}
